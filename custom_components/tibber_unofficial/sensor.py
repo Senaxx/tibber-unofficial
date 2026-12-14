@@ -190,5 +190,5 @@ class GridRewardComponentSensor(CoordinatorEntity[GridRewardsCoordinator], Senso
             name=f"Tibber unofficial ({display_identifier})",
             manufacturer="Tibber (via unofficial integration)",
             model="Tibber API",
-            sw_version=self.coordinator.config_entry.version, 
+            sw_version=str(self.coordinator.config_entry.version), 
         )
